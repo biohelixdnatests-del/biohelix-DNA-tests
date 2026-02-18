@@ -1,0 +1,1 @@
+{\n  "name": "biohelix-DNA-tests",\n  "version": "1.0.0",\n  "main": "index.js",\n  "dependencies": {\n    "react": "^18.0.0",\n    "electron": "^25.0.0",\n    "bio-js": "^0.1.0",\n    "d3": "^7.0.0"\n  },\n  "scripts": {\n    "start": "electron ."\n  }\n}
